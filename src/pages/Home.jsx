@@ -68,10 +68,11 @@ export default function Home() {
         </div>
         {/* <Map/>  flat map — replaced by the globe, kept as its fallback */}
         <MapGlobeSection />
-        <SoftwareDev />
-        <Games/>
+        {/* Order: Cybersecurity → Telecom → Software → Games */}
         <CyberSecurity />
         <Telecom />
+        <SoftwareDev />
+        <Games/>
         {/* <GroupCompanies/>  hidden for now — code kept in Sections/groupCompanies */}
         {/* <FeaturedPartnersCardLayout />  story cards — replaced by PartnersSpotlight, code kept */}
         <PartnersSpotlight />

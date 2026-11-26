@@ -12,7 +12,11 @@ import { FaMapMarkerAlt, FaEnvelope, FaPhoneAlt } from 'react-icons/fa';
 const MAP_COORDS = '32.223813,35.251828';
 const MAP_QUERY = 'Macca Mall, Rafidia Street, Nablus';
 const EMAIL = 'info@coretechpal.com';
-const PHONE_TEL = '+97092368180';
+// const PHONE_TEL = '+97092368180'; // old office number
+const PHONE_TEL = '+972595667776';
+
+// Contact form + office map are hidden for now (code kept). Set to true to show them again.
+const SHOW_FORM_AND_MAP = false;
 
 const FormPopup = ({ isOpen, type, message, onClose }) => {  
   useEffect(() => {
@@ -239,10 +243,11 @@ const Contact = () => {
             <a className="ct-card" href={`tel:${PHONE_TEL}`}>
               <span className="ct-icon" aria-hidden="true"><FaPhoneAlt /></span>
               <span className="ct-label">{t('contact.callUs')}</span>
-              <span className="ct-value" dir="ltr">{t('footer.contact.phone')}</span>
+              <span className="ct-value" dir="ltr">{t('footer.contact.mobile')}</span>
             </a>
           </div>
 
+          {SHOW_FORM_AND_MAP && (
           <div className="contact-content">
             {/* Office map (free Google embed, no API key) */}
             <div className="ct-map">
@@ -327,6 +332,7 @@ const Contact = () => {
               </button>
             </form>
           </div>
+          )}
         </div>
       </section>
     </>
