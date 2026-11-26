@@ -15,6 +15,10 @@ import primerLogo from "../../assets/icons/partners/primer.png";
 import { telecomClients } from "./telecomClients";
 import "./telecom.css";
 
+// Per-section clients ticker hidden — all clients are shown together in the Clients section.
+// Set to true to show it again.
+const SHOW_SECTION_CLIENTS = false;
+
 // Same icons as the original Products section
 const productIcons = {
   "Wooden Poles": <GiElectric />,
@@ -145,7 +149,7 @@ export default function Telecom() {
         </div>
 
         {/* 4. Clients ticker */}
-        {telecomClients.length > 0 && (
+        {SHOW_SECTION_CLIENTS && telecomClients.length > 0 && (
           <div className="tc-card tc-clients">
             <h3 className="tc-clients-title">{t("telecom.clientsTitle")}</h3>
             <div className="tc-marquee">

@@ -12,6 +12,7 @@ import {
   FaGlobe,
   FaPhoneAlt,
   FaArrowUp,
+  FaWhatsapp,
 } from 'react-icons/fa';
 
 // Previous footer is kept in Footer.old.jsx.txt and footer.old.css (not used).
@@ -116,9 +117,18 @@ function Footer() {
               <FaGlobe aria-hidden="true" />
               <a href="https://www.coretechpal.com" target="_blank" rel="noopener noreferrer">{t('footer.contact.website')}</a>
             </li>
+            {/* Old office number (kept for reference):
             <li>
               <FaPhoneAlt aria-hidden="true" />
               <a href="tel:+97092368180" dir="ltr">{t('footer.contact.phone')}</a>
+            </li> */}
+            <li>
+              <FaPhoneAlt aria-hidden="true" />
+              <a href="tel:+972595667776" dir="ltr">{t('footer.contact.mobile')}</a>
+            </li>
+            <li>
+              <FaWhatsapp aria-hidden="true" />
+              <a href="https://wa.me/972595667776" target="_blank" rel="noopener noreferrer">{t('footer.contact.whatsapp')}</a>
             </li>
           </ul>
         </div>

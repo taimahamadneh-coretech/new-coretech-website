@@ -7,6 +7,10 @@ import {
 import { softwareClients } from "./softwareClients";
 import "./softwareDev.css";
 
+// Per-section clients ticker hidden — all clients are shown together in the Clients section.
+// Set to true to show it again.
+const SHOW_SECTION_CLIENTS = false;
+
 const services = [
   { key: "web", icon: <FaCode /> },
   { key: "mobile", icon: <FaMobileAlt /> },
@@ -57,6 +61,7 @@ export default function SoftwareDev() {
           ))}
 
           {/* Clients — full-width ticker */}
+          {SHOW_SECTION_CLIENTS && (
           <div className="sw-tile sw-clients">
             <h3 className="sw-clients-title">{t("software.clientsTitle")}</h3>
             <div className="sw-marquee">
@@ -87,6 +92,7 @@ export default function SoftwareDev() {
               </div>
             </div>
           </div>
+          )}
 
         </div>
       </div>

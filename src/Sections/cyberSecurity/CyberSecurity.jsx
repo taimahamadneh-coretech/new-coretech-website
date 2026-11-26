@@ -11,6 +11,10 @@ import cyberwiseLogo from "../../assets/icons/partners/cyberwise.png";
 import { cyberClients } from "./cyberClients";
 import "./cyberSecurity.css";
 
+// Per-section clients ticker hidden — all clients are shown together in the Clients section.
+// Set to true to show it again.
+const SHOW_SECTION_CLIENTS = false;
+
 // Services grouped by category.
 // Names: services.dli.items.<key> · Descriptions: services.dli.desc.<key>
 const groups = [
@@ -161,7 +165,7 @@ export default function CyberSecurity() {
         </div>
 
         {/* Clients ticker (hidden until clients are added) */}
-        {cyberClients.length > 0 && (
+        {SHOW_SECTION_CLIENTS && cyberClients.length > 0 && (
           <div className="cy-card cy-clients">
             <h3 className="cy-clients-title">{t("cyber.clientsTitle")}</h3>
             <div className="cy-marquee">
